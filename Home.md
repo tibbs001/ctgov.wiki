@@ -7,6 +7,6 @@ AACT 2.0
 *  Data Dictionary
 *  Schema
 *  How to Access & Use AACT
-*  Sample Visualizations
+* [Sample Visualizations](https://github.com/tibbs001/ctgov/wiki/Sample-Visualizations)
 
 
