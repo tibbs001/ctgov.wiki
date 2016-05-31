@@ -6,5 +6,7 @@ AACT 2.0
 *  Points to Consider When Using AACT Data
 *  Data Dictionary
 *  Schema
-*  How to Access
+*  How to Access & Use AACT
 *  Sample Visualizations
+
+
