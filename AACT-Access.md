@@ -1,13 +1,25 @@
-There are many ways to access the information in AACT; the tool you select to gain access depends on how you intend to use it.  Being a relational database, the simplest approach is to point a database tool on your local machine to the database in the sky.
+There are many ways to access the information in AACT; the tool you use depends on your objective as well as your level of expertise with alternative technologies.  
 
 ### Database Client Tools
+AACT is a relational database, so one of the simplest approaches is to point a database client tool (that sits on your local machine) to the AACT database in the cloud.
 
 *  PostgreSQL Master
 *  [pgAdmin](https://www.pgadmin.org/)
+*  Aqua Data Studio
+*  Toad
 
 ### Visualization Tools
+One of the greatest benefits of having the AACT database available in the cloud is that a number of visualization tools allow you to download a postgres driver and then enter AACT database credentials as a data source in a visualization tool, and the tool then sees all the tables as though they were spreadsheets on the local machine.
 
-*  [Tableau Public](https://public.tableau.com/s/)Tableau Public
+*  [Tableau Public](https://public.tableau.com/s/)
+*  [Tableau]
+
+### Develop Web Sites
+
+If you know a bit about developing websites, you can find a number of free visualization tools that can be used to create useful, custom websites.
+
+*  [D3](https://d3js.org/)
+*  [Google Charts](https://developers.google.com/chart/)
 
 ### Create Your Own Instance of the Database
 
