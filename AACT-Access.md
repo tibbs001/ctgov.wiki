@@ -5,8 +5,8 @@ AACT is a relational database, so one of the simplest approaches is to point a d
 
 *  PostgreSQL Master
 *  [pgAdmin](https://www.pgadmin.org/)
-*  Aqua Data Studio
-*  Toad
+*  [Aqua Data Studio](http://www.aquafold.com/aquadatastudio.html)
+*  [Toad](https://www.toadworld.com/products/toad-for-mysql/f/22/t/8505)
 
 ### Visualization Tools
 One of the greatest benefits of having the AACT database available in the cloud is that a number of visualization tools allow you to download a postgres driver and then enter AACT database credentials as a data source in a visualization tool, and the tool then sees all the tables as though they were spreadsheets on the local machine.
