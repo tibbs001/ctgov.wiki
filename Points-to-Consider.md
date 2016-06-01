@@ -2,7 +2,7 @@
 
 ###Introduction
 
-This document suggests points for investigators to consider when planning a statistical analysis of the database for Aggregate Analysis of ClinicalTrials.gov (AACT).  It is not intended to be a comprehensive guide for using or analyzing data in AACT.  AACT includes both the study registration fields and the basic results and adverse events reporting fields.
+This document suggests points for investigators to consider when planning a statistical analysis of the database for Aggregate Analysis of ClinicalTrials.gov (AACT).  It is not intended to be a comprehensive guide for using or analyzing data in AACT.  AACT includes both the study registration fields and the basic results and adverse events reporting fields. Click [here](http://ec2-52-87-233-209.compute-1.amazonaws.com/aact_points_to_consider.pdf) to download a word document containing this information.
 
 ###Population: studies likely to be represented  
 
