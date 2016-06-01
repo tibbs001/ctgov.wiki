@@ -74,7 +74,7 @@ Methods of statistical inference such as p-values and 95% confidence intervals a
 
 In the following examples, we recommend against reporting p-values and 95% confidence intervals because the data generating mechanism is not random.    
 
-**Example 1: Descriptive analysis of studies registered in the ClinicalTrials.gov database.  **
+**Example 1: Descriptive analysis of studies registered in the ClinicalTrials.gov database.**
 In this case, the “sample” equals the “population” (i.e., the group about which we are making conclusions) and there is no role for statistical inference because there is no sample-vs-population uncertainty to be quantified. 
   
 **Example 2: Descriptive analysis of the “clinical trials enterprise” as characterized by the studies registered in ClinicalTrials.gov.**
