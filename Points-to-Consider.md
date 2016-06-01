@@ -27,7 +27,7 @@ Based on these requirements, the following are examples of characteristics that 
 
 ###Duplicate records
 
-Studies registered at ClinicalTrials.gov are identified by a unique identifier, the NCT_ID.  Because of the quality assurance measures applied by ClinicalTrials.gov staff on registration entries, we can be reasonably certain that each study (i.e., NCT_ID) entered in ClinialTrials.gov refers to a unique clinical study.  However there may be a small number of duplicate records within the database [6].  
+Studies registered at ClinicalTrials.gov are identified by a unique identifier, the NCT_ID.  Because of the quality assurance measures applied by ClinicalTrials.gov staff on registration entries, we can be reasonably certain that each study (i.e., NCT_ID) entered in ClinialTrials.gov refers to a unique clinical study.  However there may be a small number of duplicate records within the database ^^[6].  
 
 ###Types of questions that can be investigated using the ClinicalTrials.gov data  
 
