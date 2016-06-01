@@ -31,10 +31,10 @@ Studies registered at ClinicalTrials.gov are identified by a unique identifier, 
 ###Types of questions that can be investigated using the ClinicalTrials.gov data  
 The version of the ClinicalTrials.gov database that has been made publicly available through the CTTI and the DCRI contains study registration and results records. The registration records describe the study characteristics, including sponsor, disease condition, type of intervention, participant eligibility, anticipated enrollment, study design, locations, and outcome measures. Summary results and adverse events data are included in the current version of the AACT database.  The article by Tse et al <sup>[8]</sup> may be helpful in understanding the components of the basic results that are reported at ClinicalTrials.gov.  
 
-###Using the study registration data:
+###Using the study registration data
 We anticipate that investigators will use the current database to explore the characteristics of selected subsets of clinical studies (e.g., typical enrollment for a phase 3 study in breast cancer patients), and to compare and contrast these characteristics across different subgroups of studies (e.g., sponsor; device versus drug intervention; or prevention versus treatment). 
 
-###Using the study results and adverse events data:
+###Using the study results and adverse events data
 Researchers may be able to use the basic results and adverse events summary data reported at ClinicalTrials.gov for meta-analysis or systematic review (e.g., to compare the efficacy and safety of different types of diabetes therapies).  However because only a small subset of studies registered in ClinicalTrials.gov are required to report results, the results data from ClinicalTrials.gov will most likely be a useful supplement to traditional data sources used for meta-analysis or systematic review, such as published and unpublished manuscripts and abstracts.    Standard techniques for valid meta-analysis or systematic review (e.g., PRISMA statement <sup>[7]</sup>) should be used when determining how to appropriately identify and aggregate summary data gleaned from ClinicalTrials.gov and/or literature.  
 
 ###Interpretation of variables
