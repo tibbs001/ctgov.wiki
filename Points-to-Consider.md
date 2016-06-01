@@ -26,21 +26,18 @@ Based on these requirements, the following are examples of characteristics that 
 * Studies in pediatric populations may be more likely to be registered.
 
 ###Duplicate records
-
 Studies registered at ClinicalTrials.gov are identified by a unique identifier, the NCT_ID.  Because of the quality assurance measures applied by ClinicalTrials.gov staff on registration entries, we can be reasonably certain that each study (i.e., NCT_ID) entered in ClinialTrials.gov refers to a unique clinical study.  However there may be a small number of duplicate records within the database <sup>[6]</sup>.  
 
 ###Types of questions that can be investigated using the ClinicalTrials.gov data  
-
 The version of the ClinicalTrials.gov database that has been made publicly available through the CTTI and the DCRI contains study registration and results records. The registration records describe the study characteristics, including sponsor, disease condition, type of intervention, participant eligibility, anticipated enrollment, study design, locations, and outcome measures. Summary results and adverse events data are included in the current version of the AACT database.  The article by Tse et al <sup>[8]</sup> may be helpful in understanding the components of the basic results that are reported at ClinicalTrials.gov.  
 
-Using the study registration data:
+###Using the study registration data:
 We anticipate that investigators will use the current database to explore the characteristics of selected subsets of clinical studies (e.g., typical enrollment for a phase 3 study in breast cancer patients), and to compare and contrast these characteristics across different subgroups of studies (e.g., sponsor; device versus drug intervention; or prevention versus treatment). 
 
 ###Using the study results and adverse events data:
 Researchers may be able to use the basic results and adverse events summary data reported at ClinicalTrials.gov for meta-analysis or systematic review (e.g., to compare the efficacy and safety of different types of diabetes therapies).  However because only a small subset of studies registered in ClinicalTrials.gov are required to report results, the results data from ClinicalTrials.gov will most likely be a useful supplement to traditional data sources used for meta-analysis or systematic review, such as published and unpublished manuscripts and abstracts.    Standard techniques for valid meta-analysis or systematic review (e.g., PRISMA statement <sup>[7]</sup>) should be used when determining how to appropriately identify and aggregate summary data gleaned from ClinicalTrials.gov and/or literature.  
 
 ###Interpretation of variables
-
 When interpreting the study characteristics collected for a study registered with ClinicalTrials.gov, investigators are encouraged to refer to 2 NLM sites that provide authoritative definitions for the data element: study registration data elements and basic results data elements.  Interpretation of a variable may depend on:
 
 * How the question was phrased. For example, the definition of “Sponsor” does not necessarily imply that the sponsor is the agency paying for the clinical study, as might be expected from the common use of the term.
@@ -49,9 +46,7 @@ When interpreting the study characteristics collected for a study registered wit
 * Whether there is dependence between fields. Certain data elements need to be interpreted together with other data elements. For example, data elements such as enrollment date and completion date have a companion data element that indicates whether the value in the first field is an anticipated or actual value.  
     * Note that the study record may be updated by the owner of the record at any time. Fields such as enrollment type may be changed from anticipated to actual, indicating that the value entered now reflects the actual rather than the planned enrollment. When data are downloaded, the result is a snapshot of the database at that particular time point, and the history of changes made to the field is lost.  
 
-
-Data completeness and accuracy
-
+###Data completeness and accuracy
 The presence of a record in a dataset indicates that information was submitted to ClinicalTrials.gov for at least one variable in that data set before the data were downloaded from ClinicalTrials.gov. Some data elements are more/less likely than others to have missing information, depending on several known factors. For example:
 
 * The data element being required by the FDAAA and/or the ClinicalTrials.gov website. Refer to data element definitions and the comprehensive data dictionary for specifics regarding these requirements. Requirements may have changed over the history of the ClincalTrials.gov database.
@@ -68,11 +63,9 @@ Even when the data elements for a particular study are complete, users are cauti
 During our own analysis of the ClinicalTrials.gov database, several potentially unrealistic values for numeric data elements were encountered, such as an anticipated enrollment of several million subjects. When aggregate summaries of numeric data are provided, analysts are encouraged to use measures that are robust to outliers, such as medians and interquartile ranges, rather than measures such as means ± SD, which could be strongly influenced by unusually large or small values. Users may also wish to run their own consistency checks (e.g., to compare whether the number of arm descriptions provided for the study matches the data element that quantifies the number of arms in the study design).
 
 ###AACT is a snapshot at one time point
-
 The data downloaded from ClinicalTrials.gov and stored in the database for Aggregate Analysis of ClinicalTrials.gov (AACT) is a snapshot of the information that was publicly available at ClinicalTrials.gov on the download date.  Data submitters may update their ClinicalTrials.gov study record at any time but a particular version of AACT only captures the information present at one point in time.  Although changes to a study are stored in an archive history at ClinicalTrials.gov, these changes are not captured in a particular version of AACT.  A user may find that information contained in AACT differs from information currently listed on ClinicalTrials.gov.
 
 ###Use of appropriate statistical inference
-
 If the AACT results data are to be used to support a meta-analysis or systematic review of the safety or efficacy of a particular intervention, then standard methods of meta-analysis or systematic review (e.g., the PRISMA statement <sup>[7]</sup>) should be used to appropriately account for study-to-study variability and other sources of uncertainty or bias. We recommend that authors consider the following points when deciding whether to report p-values, confidence intervals, or other probability-based inference when performing aggregate analysis of the ClinicalTrials.gov database.  
 
 1. Is the data-generating mechanism random?  
@@ -81,90 +74,58 @@ Methods of statistical inference such as p-values and 95% confidence intervals a
 
 In the following examples, we recommend against reporting p-values and 95% confidence intervals because the data generating mechanism is not random.    
 
-Example 1: Descriptive analysis of studies registered in the ClinicalTrials.gov database.  
+**Example 1: Descriptive analysis of studies registered in the ClinicalTrials.gov database.  **
 In this case, the “sample” equals the “population” (i.e., the group about which we are making conclusions) and there is no role for statistical inference because there is no sample-vs-population uncertainty to be quantified. 
   
-Example 2: Descriptive analysis of the “clinical trials enterprise” as characterized by the studies registered in ClinicalTrials.gov.
+**Example 2: Descriptive analysis of the “clinical trials enterprise” as characterized by the studies registered in ClinicalTrials.gov.**
 Despite mandates for study registration (Table 1), it may be that some studies that are required to be registered are not.  In this case the sample (studies registered in ClinicalTrials.gov) may not equal the population (clinical trials enterprise). However, it is likely that those studies not registered are not excluded at random, and therefore neither p-values nor confidence intervals are helpful to support extrapolation from the sample to the population.  To support such extrapolation, we recommend careful consideration of the studies that are highly likely to be registered (see section above on Population), and to limit inference to this population so that sample-vs-population uncertainty is minimal.  
 
-2.	How can I objectively identify important differences?  
-
+###How can I objectively identify important differences?  
 In practice, p-values and confidence intervals are often employed even when there is no random data generating process in order to help highlight differences that are larger than “noise” (e.g., authors may want to highlight differences with a p-value < .001).  While this practice may not have a strong foundation in statistical philosophy, we acknowledge that many audiences (e.g., journal peer reviewers) may demand p-values because they appear to provide objective criteria for identifying larger-than-expected signals in the data.  While we don’t encourage reporting of p-values for this purpose, we do encourage analysts to specify objective criteria for evaluating signals in the data.  For example,  
 a)	Prior to examining the data, specify comparisons of major interest, or quantities to be estimated.
 b)	Determine the magnitude of differences that would have practical significance.  E.g., a 25% difference in source of funding between studies of two pediatric conditions, or a difference in enrollment of 100 participants.  
 c)	Determine appropriate formulas for quantifying differences between groups or summarizing population variability.  This quantification could take account of the observed difference, variability in the data, and the number of observations.  For example,
-•	When summarizing a continuous characteristic such as enrollment, the analyst might choose to report the median and 5th to 95th percentiles.  
-•	To quantify signal to noise, the analyst could calculate a t-statistic or a chi-squared statistic (without the p-value) and rank differences between two groups based on these values.  The analyst might pre-specify a threshold (e.g., absolute value of 3) to flag notable differences.  
+* When summarizing a continuous characteristic such as enrollment, the analyst might choose to report the median and 5th to 95th percentiles.  
+* To quantify signal to noise, the analyst could calculate a t-statistic or a chi-squared statistic (without the p-value) and rank differences between two groups based on these values.  The analyst might pre-specify a threshold (e.g., absolute value of 3) to flag notable differences.  
 
+###Other tips
+* Users are encouraged to refer to the Schema diagram in the Comprehensive Data Dictionary to determine the relationships between the different data sets that comprise AACT. These relationships determine how data sets may be merged together.
 
-Specific tips for working with the AACT database
+*  Each table contains the NCT_ID which uniquely identifies the study related to the data. Every row in every study-related table is linked to its study through this NCT_ID. 
 
-1.	Data formats and supporting documents:
+* The MESH_THESAURUS table does not have a formal relationship with AACT tables. The MESH_THESAURUS is provided so that users may look up a particular MeSH term (MESH_TERM) in the thesaurus, for example, to determine the position of this term in the MeSH trees hierarchy (MESH_ID).  Information in the MESH_THESAURUS table is periodically updated from NLM’s MeSH Site. For more information on MeSH, please refer to the section below titled ‘MeSH terms in CONDITION_BROWSE and INTERVENTION_BROWSE’ and to NLM’s MeSH Site.
 
-The AACT database extracts are available for download in three formats:  
+###Use of the GROUPS table
 
-•	Oracle dmp file(s) for users who plan to import the data extracts into an Oracle database.  A “readme” document is provided with instructions and troubleshooting tips.
+The GROUPS table contains records that describe the arms or groups in the clinical study.  For example a two arm study may assign participants to one of two study arms:  the first in which participants receive placebo drug in addition to standard of care, and the second in which participants receive an experimental drug in addition to standard of care.  Information about arms or groups is provided by the data submitter when a study is first registered with ClinicalTrials.gov. Once the study is completed, results data may be submitted to ClinicalTrials.gov. At that time results will be described for each arm or group (and potentially also for the overall study population), along with a description of the arm or group. 
 
-•	SAS transport files for users who plan to work with the data extracts in SAS software (version 9 or later). A “readme” document is provided with instructions for reading the transport files in SAS.
+Users may wish to merge records from the GROUPS table with records in one or more of the results data sets, for example to see the age distribution of participants in the Placebo arm.  This can be achieved by joining the required tables (e.g., baseline_measures with groups) by the NCT_ID & ctgov_group_enumerator.  
 
-•	Pipe-delimited text files for users who plan to work with the data extracts in other software.  Three “readme” documents are provided, the first providing general guidance for using the text files, the second providing suggestions for reading these files in the R statistical computing environment, and the third providing suggestions for reading these files with SAS software. SAS users will probably find the SAS transport files more convenient to work with, but may need to use the text files if unable to read the transport files (e.g., if using a SAS version preceding version 9). 
+4. Information about trial sites (FACILITIES, REMOVED_COUNTRIES, and LOCATION_COUNTRIES) 
 
-Past users have reported some difficulties using the text files, partly due to the presence of some fields with very long text values which span multiple lines, may include embedded soft returns (line feed or LF characters), or may include isolated or unmatched double quotes.  These characteristics may result in incorrect parsing of fields and/or records. Suggestions for addressing these specific issues are provided in the three “readme” documents (README_GENERAL, README_R, and README_SAS) provided with the text files.  Users are encouraged to use the file CLINICAL_STUDY_NOCOB.txt file in place of CLINICAL_STUDY.txt, unless they need the information contained within the long descriptive fields (for example BRIEF_SUMMARY, CRITERIA, DETAILED_DESCRIPTION). 
+In some cases, data submitters remove sites from the study record.  If a site was removed before the data were downloaded then it is not included in the FACILITIES dataset.  If all sites in a country have been removed from the study record for a particular NCT_ID then an algorithm run at the National Library of Medicine (NLM) creates a record for that country and NCT_ID in the REMOVED_COUNTRIES table.  The reasons why sites are removed from the FACILITIES table are varied but unknown.  For example, a site may have been removed because it was never initiated or because it was entered with incorrect information.  The recommended action for sites that have completed or terminated enrollment is to change the enrollment status to “Completed” or “Terminated”, however, such sites are sometimes deleted from the study record by the responsible party.  Data analysts may consider using information from the REMOVED_COUNTRIES dataset to supplement the information about trial locations that is contained in FACILITIES, particularly for studies that have completed enrollment and have no records in FACILITIES.  
 
-2.	Schema diagram, Record identifiers & NCT_IDs, and MESH_THESAURUS data set:
-
-•	Users are encouraged to refer to the Schema diagram in the Comprehensive Data Dictionary to determine the relationships between the different data sets that comprise AACT. These relationships determine how data sets may be merged together.
-
-•	Each data set in AACT contains a unique record identifier which is referred to as the primary key in the Comprehensive Data dictionary.  For example, the NCT_ID is the primary key in the CLINICAL_STUDY data set.  This NCT_ID also identifies unique studies in AACT.  Some data sets also contain an identifier referred to as a foreign key.  For example, in the CONDITIONS data set CONDITION_ID is the primary key and NCT_ID is the foreign key.  This data set may contain multiple records per NCT_ID.  The CONDITIONS data set may be merged with the CLINICAL_STUDY data set by the NCT_ID in order to obtain the disease conditions that are associated with each study. 
-
-•	Some data sets do not contain the NCT_ID identifier.  To associate records in such data sets with a particular study, the user will need to merge these data sets with the data set or data sets that are higher in the schema hierarchy in order to obtain the NCT_ID.  For example the data set RESULTS_BASELINE_MEASURES can be merged with RESULTS_BASELINE by the identifier RSLTS_BASELINE_ID.  This merged data can then be merged with CLINICAL_STUDY by the NCT_ID.    
-
-•	The MESH_THESAURUS data set does not have a formal relationship with other data sets in AACT. The MESH_THESAURUS is provided so that users may look up a particular MeSH term (MESH_TERM) in the thesaurus, for example, to determine the position of this term in the MeSH trees hierarchy (MESH_ID).  MESH_THESAURUS was created from the most recently available (2015) MeSH trees information available from NLM’s MeSH Site. For more information on MeSH, please refer to the section below titled ‘MeSH terms in CONDITION_BROWSE and INTERVENTION_BROWSE’ and to NLM’s MeSH Site.
-
-
-
-3.	Use of the ARM_GROUPS data set
-
-The ARM_GROUPS data set contains records that describe the arms or groups in the clinical study.  For example a two arm study may assign participants to one of two study arms:  the first in which participants receive placebo drug in addition to standard of care, and the second in which participants receive an experimental drug in addition to standard of care.  Information about arms or groups is provided by the data submitter when a study is first registered with ClinicalTrials.gov. Once the study is completed, results data may be submitted to ClinicalTrials.gov. At that time results will be described for each arm or group (and potentially also for the overall study population), along with a description of the arm or group. Thus a study may have multiple records in the ARM_GROUPS data set, some coming from the information that was submitted when the study was registered, and some coming from the information that was submitted when results and adverse events were reported.  The following values in the ARM_GROUP_TYPE field indicate that this record in the ARM_GROUPS data set relates to a specific component of the reported results:
-o	Participant Flow
-o	Baseline
-o	Results Outcome
-o	Reported Event
-Users may wish to merge records from the ARM_GROUPS data set with records in one or more of the results data sets, for example to see the age distribution of participants in the Placebo arm.  This can be achieved by merging the required data sets (e.g., RESULTS_BASELINE_MEASURE_CATGY with ARM_GROUPS) by the ARM_GROUP_ID identifier.  When merging data sets with ARM_GROUPS, users are cautioned against overwriting variables named DESCRIPTION that are present in various results data sets with the variable named DESCRIPTION in the ARM_GROUPS data set.
-
-4.	Information about trial sites (FACILITIES, REMOVED_COUNTRIES, and LOCATION_COUNTRIES) 
-
-Information about organizations (trials sites) where the protocol is/was being conducted is stored in the FACILITIES dataset.  This is a snapshot of the facility information that was included in the study record on the date when the data were downloaded from ClinicalTrials.gov.  Sites that were initiated after the data were downloaded are not included.  
-
-In some cases, data submitters remove sites from the study record.  If a site was removed before the data were downloaded then it is not included in the FACILITIES dataset.  If all sites in a country have been removed from the study record for a particular NCT_ID then an algorithm run at the National Library of Medicine (NLM) creates a record for that country and NCT_ID in the REMOVED_COUNTRIES dataset.  The reasons why sites are removed from the FACILITIES dataset are varied but unknown.  For example, a site may have been removed because it was never initiated or because it was entered with incorrect information.  The recommended action for sites that have completed or terminated enrollment is to change the enrollment status to “Completed” or “Terminated”, however, such sites are sometimes deleted from the study record by the responsible party.  Data analysts may consider using information from the REMOVED_COUNTRIES dataset to supplement the information about trial locations that is contained in FACILITIES, particularly for studies that have completed enrollment and have no records in FACILITIES.  
-
-Note:  Should we remove the Countries table?  It duplicates what's in Facilities
+The Countries table provides unique instances of Countries identified for a study in Facilities
 The COUNTRIES table is created by a National Library of Medicine (NLM) algorithm from the FACILITIES table. This algorithm identifies the unique facility countries associated with each NCT_ID in the FACILITIES table and stores these countries in the COUNTRIES table for each NCT_ID. In general, all countries listed in the FACILITIES table for a particular NCT_ID were also listed in the COUNTRIES table for that NCT_ID, and vice versa. Users who are interested in identifying countries where participants are being/were enrolled may use either the FACILITIES or the COUNTRIES tables with equivalent results.  
 
-5.	MeSH terms in CONDITION_BROWSE and INTERVENTION_BROWSE
+5. MeSH terms in CONDITION_BROWSE and INTERVENTION_BROWSE
 
-When data submitters provide information about studies at ClinicalTrials.gov they are encouraged to use Medical Subject Heading (MeSH) terminology in fields such as interventions, conditions, and keywords.  The CONDITION_BROWSE and INTERVENTION_BROWSE data sets contain relevant MeSH terms generated by an NLM algorithm that may be used to supplement the information about study conditions and interventions supplied by the data submitter. The CONDITION_BROWSE and INTERVENTION_BROWSE datasets contain Medical Subject Heading (MeSH) terms generated by an algorithm run by the National Library of Medicine (NLM). The NLM algorithm is re-run nightly on all studies in the ClinicalTrials.gov database, and sources the most up-to-date information in the study record, the latest version of the algorithm, and the version of the MeSH thesaurus in use at that time.    
+When data submitters provide information about studies at ClinicalTrials.gov they are encouraged to use Medical Subject Heading (MeSH) terminology in fields such as interventions, conditions, and keywords.  The CONDITION_BROWSE and INTERVENTION_BROWSE tables contain relevant MeSH terms generated by an NLM algorithm that may be used to supplement the information about study conditions and interventions supplied by the data submitter. The CONDITION_BROWSE and INTERVENTION_BROWSE tables contain Medical Subject Heading (MeSH) terms generated by an algorithm run by the National Library of Medicine (NLM). The NLM algorithm is re-run nightly on all studies in the ClinicalTrials.gov database, and sources the most up-to-date information in the study record, the latest version of the algorithm, and the version of the MeSH thesaurus in use at that time.    
 
-6.	 “Delayed Results” data elements available in AACT
+6. “Delayed Results” data elements available in AACT
 
 A responsible party may delay the deadline for submitting results information to ClinicalTrials.gov if one of the following two certification conditions applies to the trial:
-•	Initial approval:  trial completed before a drug, biologic or device studied in the trial is initially approved, licensed or cleared by the FDA for any use.
-•	New use: the manufacturer of a drug, biologic or device is the sponsor of the trial and has filed or will file within one year, an application seeking FDA approval, licensure, or clearance of the new use studied in the trial.
+* Initial approval:  trial completed before a drug, biologic or device studied in the trial is initially approved, licensed or cleared by the FDA for any use.
+* New use: the manufacturer of a drug, biologic or device is the sponsor of the trial and has filed or will file within one year, an application seeking FDA approval, licensure, or clearance of the new use studied in the trial.
 A responsible party may also request, for good cause, an extension of the deadline for the submission of results.
 
-The date when the first certification or extension request for a trial was received by ClinicalTrials.gov is public information, but is not included among the data elements that can be downloaded from ClinicalTrials.gov. The National Library of Medicine sent a list of studies that had submitted a certification or extension request before March 27, 2016, and the date of the first certification or extension request (FIRSTRECEIVED_DISPOSITION_DATE) to CTTI/DCRI for incorporation into the 2016 March update of AACT. This information is not currently included in the Oracle dmp file, but is included in the following formats:
-•	Pipe delimited text output:  File is named ‘delayed_results.txt’
-•	SAS CPORT transport: Data set is named DELAYED_RESULTS and is included in the SAS transport file named “aact201603_study_data_1.xpt”.
+The date when the first certification or extension request for a trial was received by ClinicalTrials.gov is public information, but is not included among the data elements that can be downloaded from ClinicalTrials.gov. (We need to define how/when we obtain delayed results info.)
 
+The National Library of Medicine provides a list of studies that submitted a certification or extension request and the date of the first certification or extension request (FIRST_RECEIVED_DISPOSITION_DATE).
 
+In general, the content that is contained in the AACT database preserves the content in the source XML files that are downloaded from ClinicalTrials.gov.
 
-7.	Pipe  (‘|’) characters within character fields replaced with slash (‘/’)
-
-In general, the content that is contained in the AACT database preserves the content in the source XML files that are downloaded from ClinicalTrials.gov.  However in the March 27, 2016 and other recent downloads we found that some character fields contained a vertical pipe (‘|’) within the field. Since these embedded pipes would create problems for users attempting to read the pipe-delimited text file extract format of AACT, and no other character string could be identified to use as an alternative delimiter, it was decided to remove embedded pipes from within character fields and replace them with a slash (‘/’).  
-
-
-
-References
+###References
 
 1.	Zarin, D. A., Tse, T. T., Williams, R. J., Califf, R. M., and Ide, N. C. (2011).  The ClinicalTrials.gov results database – update and key issues.  N Engl J Med 364: 852–60.
 2.	Food and Drug Administration Amendments Act of 2007.  Public Law 110-95.
