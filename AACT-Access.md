@@ -1,4 +1,4 @@
-There are many ways to access the information in AACT; the tool you use depends on your objective as well as your level of expertise with alternative technologies.  
+There are many ways to access the information in AACT; the tool you use depends on your research goals as well as your level of expertise with alternative technologies.  
 
 ### Database Client Tools
 AACT is a relational database, so one of the simplest approaches is to point a database client tool (that sits on your local machine) to the AACT database in the cloud.  If you're comfortable with SQL, you can refer to the schema and immediately start perusing the data. If you're SQL skills are more basic, feel free to refer to some of these sample SQL queries  to get started.  
