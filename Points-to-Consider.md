@@ -1,4 +1,4 @@
-#Points to consider for statistical analysis using the database for Aggregate Analysis of ClinicalTrials.gov
+#Points to consider for statistical analysis using AACT
 
 ###Introduction
 
