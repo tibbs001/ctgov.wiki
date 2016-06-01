@@ -16,22 +16,20 @@ The ClinicalTrials.gov trial registry was released for the registration of studi
 
 Based on these requirements, the following are examples of characteristics that may influence the likelihood that a study is included in the ClinicalTrials.gov registry:  
 
-•	Interventional studies are more likely to be registered than observational studies.
-•	Studies that began before the ICMJE requirement in July 2005 are less likely to be registered, especially if their results are unpublished (e.g., negative studies).
-•	Studies with drug, biological, or device interventions are more likely to be registered than studies of other interventions.
-•	Studies with at least one site in the United States or European Union are more likely to be registered than studies with no such sites.  
-•	Studies involving a drug or device that is manufactured in the United States are more likely to be registered than studies involving a drug or device manufactured outside of the United States.
-•	Studies subject to an IND or IDE are more likely to be registered (i.e., if the study is intended to support approval for marketing in the United States).  
-•	Phase 1 adult drug studies or small feasibility studies of devices are less likely to be registered.  
-•	Studies in pediatric populations may be more likely to be registered.
+* Interventional studies are more likely to be registered than observational studies.
+* Studies that began before the ICMJE requirement in July 2005 are less likely to be registered, especially if their results are unpublished (e.g., negative studies).
+* Studies with drug, biological, or device interventions are more likely to be registered than studies of other interventions.
+* Studies with at least one site in the United States or European Union are more likely to be registered than studies with no such sites.  
+* Studies involving a drug or device that is manufactured in the United States are more likely to be registered than studies involving a drug or device manufactured outside of the United States.
+* Studies subject to an IND or IDE are more likely to be registered (i.e., if the study is intended to support approval for marketing in the United States).  
+* Phase 1 adult drug studies or small feasibility studies of devices are less likely to be registered.  
+* Studies in pediatric populations may be more likely to be registered.
 
-
-Duplicate records
+###Duplicate records
 
 Studies registered at ClinicalTrials.gov are identified by a unique identifier, the NCT_ID.  Because of the quality assurance measures applied by ClinicalTrials.gov staff on registration entries, we can be reasonably certain that each study (i.e., NCT_ID) entered in ClinialTrials.gov refers to a unique clinical study.  However there may be a small number of duplicate records within the database [6].  
 
-
-Types of questions that can be investigated using the ClinicalTrials.gov data  
+###Types of questions that can be investigated using the ClinicalTrials.gov data  
 
 The version of the ClinicalTrials.gov database that has been made publicly available through the CTTI and the DCRI contains study registration and results records. The registration records describe the study characteristics, including sponsor, disease condition, type of intervention, participant eligibility, anticipated enrollment, study design, locations, and outcome measures. Summary results and adverse events data are included in the current version of the AACT database.  The article by Tse et al [8] may be helpful in understanding the components of the basic results that are reported at ClinicalTrials.gov.  
 
@@ -42,15 +40,15 @@ Using the study results and adverse events data:
 Researchers may be able to use the basic results and adverse events summary data reported at ClinicalTrials.gov for meta-analysis or systematic review (e.g., to compare the efficacy and safety of different types of diabetes therapies).  However because only a small subset of studies registered in ClinicalTrials.gov are required to report results, the results data from ClinicalTrials.gov will most likely be a useful supplement to traditional data sources used for meta-analysis or systematic review, such as published and unpublished manuscripts and abstracts.    Standard techniques for valid meta-analysis or systematic review (e.g., PRISMA statement [7]) should be used when determining how to appropriately identify and aggregate summary data gleaned from ClinicalTrials.gov and/or literature.  
 
 
-Interpretation of variables
+###Interpretation of variables
 
 When interpreting the study characteristics collected for a study registered with ClinicalTrials.gov, investigators are encouraged to refer to 2 NLM sites that provide authoritative definitions for the data element: study registration data elements and basic results data elements.  Interpretation of a variable may depend on:
 
-•	How the question was phrased. For example, the definition of “Sponsor” does not necessarily imply that the sponsor is the agency paying for the clinical study, as might be expected from the common use of the term.
-•	Whether the respondent can enter a free-text answer to a specific question, or is restricted to a fixed set of possible responses. 
-o	Note that the definition of a data element and the available responses may have changed over time. The most recent data element definitions are available at http://prsinfo.clinicaltrials.gov/definitions.html (study data) and http://prsinfo.clinicaltrials.gov/results_definitions.html (results data).  A history of changes through September 2011 for the study variable definitions can be viewed in the Comprehensive Data Dictionary 2011 available at http://ctti-clinicaltrials.org/files/documents/AACTcomprehensiveDataDictionaryV3_2011.xlsx. 
-•	Whether there is dependence between fields. Certain data elements need to be interpreted together with other data elements. For example, data elements such as enrollment date and completion date have a companion data element that indicates whether the value in the first field is an anticipated or actual value.  
-o	Note that the study record may be updated by the owner of the record at any time. Fields such as enrollment type may be changed from anticipated to actual, indicating that the value entered now reflects the actual rather than the planned enrollment. When data are downloaded, the result is a snapshot of the database at that particular time point, and the history of changes made to the field is lost.  
+* How the question was phrased. For example, the definition of “Sponsor” does not necessarily imply that the sponsor is the agency paying for the clinical study, as might be expected from the common use of the term.
+* Whether the respondent can enter a free-text answer to a specific question, or is restricted to a fixed set of possible responses. 
+    **Note that the definition of a data element and the available responses may have changed over time. The most recent data element definitions are available at http://prsinfo.clinicaltrials.gov/definitions.html (study data) and http://prsinfo.clinicaltrials.gov/results_definitions.html (results data).  A history of changes through September 2011 for the study variable definitions can be viewed in the Comprehensive Data Dictionary 2011 available at http://ctti-clinicaltrials.org/files/documents/AACTcomprehensiveDataDictionaryV3_2011.xlsx. 
+* Whether there is dependence between fields. Certain data elements need to be interpreted together with other data elements. For example, data elements such as enrollment date and completion date have a companion data element that indicates whether the value in the first field is an anticipated or actual value.  
+    * Note that the study record may be updated by the owner of the record at any time. Fields such as enrollment type may be changed from anticipated to actual, indicating that the value entered now reflects the actual rather than the planned enrollment. When data are downloaded, the result is a snapshot of the database at that particular time point, and the history of changes made to the field is lost.  
 
 
 Data completeness and accuracy
